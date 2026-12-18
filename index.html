@@ -3,64 +3,68 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#1438CF">
-  <meta name="description" content="HAKO STUDIOS. Estúdio criativo independente de web design, direção de arte, fotografia e audiovisual.">
-  <title>HAKO STUDIOS</title>
+  <meta name="theme-color" content="#000189">
+  <meta name="description" content="HAKO STUDIOS. Direção criativa, fotografia, design e experiências digitais.">
+  <title>HAKO STUDIOS — Digital Artifact</title>
   <link rel="icon" href="data:,">
-  <script type="module" crossorigin src="./assets/hako-B9uMkAcH.js"></script>
-  <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-B5Qt9EMX.js">
-  <link rel="stylesheet" crossorigin href="./assets/hako-Dp9YeUQX.css">
+  <link rel="preload" href="./artifact/hako.png" as="image" fetchpriority="high">
+  <link rel="preload" href="./artifact/fonts/unbounded.woff2" as="font" type="font/woff2" crossorigin>
+  <script type="module" crossorigin src="./assets/hako-p-idTzC7.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/navigation-3smAT4Mo.js">
+  <link rel="stylesheet" crossorigin href="./assets/navigation-DHdO8IQ7.css">
+  <link rel="stylesheet" crossorigin href="./assets/hako-6u05Bde1.css">
 </head>
 <body>
+  
   <a class="skip" href="#inicio">Pular para o conteúdo</a>
   <header class="top" data-topo>
-    <a class="brand" href="#inicio" aria-label="Hako Studios, início">HAKO<span>STUDIOS</span></a>
-    <nav class="nav" aria-label="Principal">
-      <a href="#inicio">Início</a>
-      <a href="#trabalhos">Trabalhos</a>
-      <a href="#estudio">Estúdio</a>
-      <a href="#identidade">Identidade</a>
-      <span aria-disabled="true">Serviços</span>
+    <a class="brand" href="./" aria-label="HAKO STUDIOS, início">HAKO STUDIOS</a>
+    <nav class="nav" aria-label="Navegação principal">
+      <a href="#sala">Sala 3D</a>
+      <a href="#estudio">Studios</a>
+      <a href="#fluxo">Session</a>
+      <a href="#frequencia">Rec</a>
+      <a href="#universos">Universos</a>
       <a href="#contatos">Contato</a>
     </nav>
     <button class="menu-toggle" type="button" data-menu-abre aria-expanded="false" aria-controls="menu">Menu <span aria-hidden="true">+</span></button>
   </header>
-
-  <div id="menu" class="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu" hidden>
-    <div class="menu-top">
-      <span class="brand">HAKO<span>STUDIOS</span></span>
+  <div class="menu" id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu" hidden inert>
+    <div class="menu__barra">
+      <p class="brand">HAKO STUDIOS</p>
       <button class="menu-toggle" type="button" data-menu-fecha>Fechar <span aria-hidden="true">×</span></button>
     </div>
-    <nav aria-label="Menu principal">
-      <a href="#inicio">Início</a>
-      <a href="#trabalhos">Trabalhos</a>
-      <a href="#estudio">Estúdio</a>
-      <a href="#identidade">Identidade</a>
-      <span aria-disabled="true">Serviços</span>
+    <nav class="menu__nav" aria-label="Navegação principal">
+      <ol class="menu__lista">
+        <li><a class="menu__link" href="#sala" data-depth><span class="menu__n" aria-hidden="true">01</span><span class="menu__nome">Sala 3D</span><span class="menu__leg">Inside My Mind</span><span class="menu__arrow" aria-hidden="true">↗</span></a></li>
+        <li><a class="menu__link" href="#estudio" data-depth><span class="menu__n" aria-hidden="true">02</span><span class="menu__nome">Studios</span><span class="menu__leg">Matéria Viva</span><span class="menu__arrow" aria-hidden="true">↗</span></a></li>
+        <li><a class="menu__link" href="#fluxo" data-depth><span class="menu__n" aria-hidden="true">03</span><span class="menu__nome">Session</span><span class="menu__leg">Fluxo</span><span class="menu__arrow" aria-hidden="true">↗</span></a></li>
+        <li><a class="menu__link" href="#frequencia" data-depth><span class="menu__n" aria-hidden="true">04</span><span class="menu__nome">Rec</span><span class="menu__leg">Frequência</span><span class="menu__arrow" aria-hidden="true">↗</span></a></li>
+        <li><a class="menu__link" href="#universos" data-depth><span class="menu__n" aria-hidden="true">05</span><span class="menu__nome">Universos</span><span class="menu__leg">Índice HAKO</span><span class="menu__arrow" aria-hidden="true">↗</span></a></li>
+        <li><a class="menu__link" href="#contatos" data-depth><span class="menu__n" aria-hidden="true">06</span><span class="menu__nome">Contato</span><span class="menu__leg">Fale com a HAKO</span><span class="menu__arrow" aria-hidden="true">↗</span></a></li>
+      </ol>
     </nav>
     <div class="menu-contacts" aria-label="Contatos HAKO">
       <a href="https://wa.me/5511963461612" target="_blank" rel="noopener noreferrer">WhatsApp</a>
       <a href="https://www.instagram.com/nunes_filipe/" target="_blank" rel="noopener noreferrer">@nunes_filipe</a>
     </div>
   </div>
-
   <main>
-    <section class="entrance" id="inicio" aria-labelledby="entrance-title" tabindex="-1">
-      <div class="entrance-art">
-        <h1 class="entrance-word" id="entrance-title">HAKO</h1>
-        <div class="entrance-word entrance-word--photo" aria-hidden="true">HAKO</div>
-      </div>
-      <div class="entrance-frame" aria-hidden="true"></div>
-      <p class="entrance-title">The Entrance</p>
-      <div class="entrance-foot">
-        <p>Estúdio criativo<br>independente</p>
-        <a href="#estudio">Entre no estúdio <span aria-hidden="true">↓</span></a>
-        <p>Web design · Direção de arte<br>Fotografia · Audiovisual</p>
+    <section id="inicio" class="origin" tabindex="-1">
+      <canvas class="orbits" aria-hidden="true"></canvas>
+      <h1 class="signature">
+        <img src="./artifact/hako.png" width="1536" height="1024" fetchpriority="high" draggable="false" alt="HAKO Studios">
+        <span class="chrome-light" aria-hidden="true"></span>
+      </h1>
+      <div class="lens" aria-hidden="true"></div>
+      <div class="origin-foot">
+        <span>Laboratório criativo<br>independente</span>
+        <a href="#sala">Entrar na sala <span aria-hidden="true">↓</span></a>
+        <button id="inspect" aria-pressed="false">Inspecionar +</button>
       </div>
     </section>
-
-    <section class="sala" id="estudio" aria-labelledby="awakening-title" aria-describedby="awakening-controls" tabindex="-1">
-      <span id="identidade" class="identity-anchor" tabindex="-1" aria-label="Identidade"></span>
+    <section class="sala" id="sala" aria-label="Inside My Mind" tabindex="-1">
+      <span id="identidade" class="identity-anchor" tabindex="-1" aria-label="Identity"></span>
       <div class="sala-palco" data-palco>
         <div class="sala-camera" data-camera>
           <div class="parede parede--teto" aria-hidden="true">
@@ -79,25 +83,58 @@
             <div class="aj" data-ajuste data-enche=".72"><span class="aj__t">ESTÚDIO CRIATIVO INDEPENDENTE</span></div>
           </div>
           <div class="parede parede--fundo">
-            <img class="mural-estudio" src="./assets/mural-estudio-DZ5QfIgs.webp" width="1536" height="864"
-              alt="Águias bicéfalas azuis em relevo, repetidas sobre um mosaico." loading="lazy" decoding="async">
-            <div class="awakening-film" aria-hidden="true" hidden>
-              <div class="awakening-film__frame">
-                <img class="awakening-film__still" alt="" decoding="async">
-                <video class="awakening-film__reveal" muted playsinline preload="none" disablepictureinpicture disableremoteplayback tabindex="-1"></video>
-                <video class="awakening-film__orbit" muted loop playsinline preload="none" disablepictureinpicture disableremoteplayback tabindex="-1"></video>
+            <section class="identity identity--standalone" inert aria-labelledby="identity-title" tabindex="-1">
+              <div class="identity-heading">
+                <p>Fundador</p>
+                <h2 id="identity-title">Identity</h2>
               </div>
-            </div>
-            <canvas class="awakening-wall" aria-hidden="true"></canvas>
-          </div>
-          <div class="awakening-installation" aria-hidden="true" hidden>
-            <div class="awakening-sculpture">
-              <div class="awakening-face awakening-face--back"></div>
-              <div class="awakening-face awakening-face--front">
-                <video class="awakening-light" muted playsinline preload="none" disablepictureinpicture disableremoteplayback tabindex="-1"></video>
-                <span class="awakening-specular"></span>
+              <div class="identity-view" data-identity-view>
+                <canvas class="identity-mesh" aria-hidden="true"></canvas>
+                <div class="identity-object">
+                  <div class="identity-edge" aria-hidden="true"></div>
+                  <article class="identity-face identity-front" aria-label="Frente da credencial">
+                    <div class="identity-card-head">
+                      <span class="identity-mark">HAKO STUDIOS</span>
+                      <span>HAKO IDENTITY CARD</span>
+                    </div>
+                    <img class="identity-portrait" src="./identity/filipe-nunes.webp" alt="Retrato original de Filipe Nunes" width="640" height="960" loading="eager" decoding="async" draggable="false">
+                    <div class="identity-name">
+                      <strong>Filipe<br>Nunes</strong>
+                      <span>DIRETOR CRIATIVO</span>
+                    </div>
+                    <span class="identity-seal" role="img" aria-label="Selo HAKO com a águia bicéfala cromada"></span>
+
+                    <div class="identity-card-foot"><span>HAKO — 001</span><span>CREATIVE STUDIOS / INTERNAL ISSUE</span></div>
+                  </article>
+                  <article class="identity-face identity-back" aria-label="Verso da credencial" aria-hidden="true">
+
+                    <div class="identity-card-head">
+                      <span class="identity-mark">Direção criativa</span>
+                      <span>HAKO — 001</span>
+                    </div>
+                    <div class="identity-bio">
+                      <strong>BEHIND HAKO</strong>
+                      <p>Filipe Nunes, a mente criativa por trás da HAKO Studios.</p>
+                      <p>Transito entre moda, tecnologia, música, arte, pessoas e negócios para transformar ideias em experiências.</p>
+                      <p>Crio conectando estética, estratégia e relações.</p>
+                    </div>
+                    <div class="identity-fields">
+                      <span>CREATIVE DIRECTOR</span>
+                      <span>WEB DESIGNER</span>
+                      <span>AUDIOVISUAL</span>
+                      <span>MUSIC</span>
+                      <span>FASHION</span>
+                      <span>CREATIVE STRATEGY</span>
+                    </div>
+                    <div class="identity-card-foot"><span>DA IMAGEM À INTERAÇÃO</span><span class="identity-signature" aria-hidden="true">FN</span></div>
+                  </article>
+                </div>
               </div>
-            </div>
+              <div class="identity-actions">
+                <span id="identity-instructions">Arraste para girar</span>
+                <button type="button" class="identity-flip" aria-describedby="identity-instructions">Ver verso <span aria-hidden="true">↻</span></button>
+              </div>
+            </section>
           </div>
         </div>
         <div class="passage" aria-hidden="true">
@@ -106,72 +143,96 @@
             <span>MY MIND</span>
           </div>
         </div>
-        <div class="awakening-caption">
-          <div>
-            <h2 id="awakening-title">The Awakening</h2>
-            <p id="awakening-controls"><span class="awakening-keys">↑ ↓</span> <span class="awakening-scroll">Role para</span> Aproximar / recuar</p>
-          </div>
-          <span class="awakening-track" aria-hidden="true"><span></span></span>
-        </div>
-        <section class="identity" aria-labelledby="identity-title" inert>
-          <div class="identity-heading">
-            <p>Chapter IV</p>
-            <h2 id="identity-title">Identity</h2>
-          </div>
-          <div class="identity-view" data-identity-view>
-            <canvas class="identity-mesh" aria-hidden="true"></canvas>
-            <div class="identity-object">
-              <div class="identity-edge" aria-hidden="true"></div>
-              <article class="identity-face identity-front" aria-label="Frente da credencial">
-                <div class="identity-card-head">
-                  <span class="identity-mark">HAKO <small>STUDIOS</small></span>
-                  <span>HAKO IDENTITY CARD</span>
-                </div>
-                <img class="identity-portrait" src="./identity/filipe-nunes.webp" alt="Retrato original de Filipe Nunes" width="640" height="960" loading="lazy" decoding="async" draggable="false">
-                <div class="identity-name">
-                  <strong>Filipe<br>Nunes</strong>
-                  <span>Creative Director</span>
-                </div>
-                <span class="identity-seal" role="img" aria-label="Selo HAKO com águia bicéfala">
-                  <span></span>
-                </span>
-                <div class="identity-card-foot"><span>HAKO — 001</span><span>CREATIVE STUDIOS / INTERNAL ISSUE</span></div>
-              </article>
-              <article class="identity-face identity-back" aria-label="Verso da credencial" aria-hidden="true">
-                <span class="identity-etch" aria-hidden="true"></span>
-                <div class="identity-card-head">
-                  <span class="identity-mark">HAKO <small>STUDIOS</small></span>
-                  <span>HAKO — 001</span>
-                </div>
-                <div class="identity-bio">
-                  <strong>Behind Hako</strong>
-                  <p>Sou Filipe Nunes, o criativo por trás da HAKO. A fotografia me faz olhar para a luz, o audiovisual me faz pensar em ritmo. Na direção criativa e no digital, junto os dois para criar experiências em que a imagem reage a quem a vê.</p>
-                </div>
-                <div class="identity-fields"><span>Creative Direction</span><span>Photography</span><span>Audiovisual</span><span>Web Design</span></div>
-                <div class="identity-card-foot"><span>DA IMAGEM À INTERAÇÃO</span><span class="identity-signature" aria-hidden="true">HAKO</span></div>
-              </article>
-            </div>
-          </div>
-          <div class="identity-actions">
-            <span id="identity-instructions">Arraste para girar</span>
-            <button type="button" class="identity-flip" aria-describedby="identity-instructions">Ver verso <span aria-hidden="true">↻</span></button>
-          </div>
-        </section>
+        <a class="room-link" href="#identidade">Identity ↓</a>
       </div>
     </section>
-    <section class="works-entry" id="trabalhos" aria-labelledby="works-title" tabindex="-1">
-      <h2 id="works-title">Selected<br>Works</h2>
+    <section id="estudio" class="matter piece" tabindex="-1" aria-labelledby="matter-title">
+      <div class="edition">
+        <p class="imprint"><span>01</span> HAKO Studios</p>
+        <h2 id="matter-title">Matéria<br>viva.</h2>
+        <p>Laboratório criativo de direção de arte, design, fotografia, audiovisual e desenvolvimento web.</p>
+        <a href="#fluxo">Próxima peça · Fluxo ↓</a>
+      </div>
+      <div class="casting">
+        <canvas id="metal" tabindex="0" aria-label="Escultura de cromo. Arraste ou use as setas para girar."></canvas>
+        <p class="gesture">Arraste para girar</p>
+        <div class="cast-tools">
+          <button id="still" type="button">Pausar</button>
+          <label>Tensão <input id="tension" type="range" min="0" max="100" value="48"></label>
+          <button id="polish" type="button" aria-pressed="false">Cromo azul</button>
+        </div>
+      </div>
+    </section>
+    <section id="fluxo" class="piece" tabindex="-1" aria-labelledby="flow-title">
+      <span id="trabalhos" aria-hidden="true"></span>
+      <div class="edition">
+        <p class="imprint"><span>02</span> HAKO Session</p>
+        <h2 id="flow-title">Fluxo.</h2>
+        <p>A pista é o ponto de encontro. Criamos experiências imersivas que aproximam pessoas pela música e pela cultura.</p>
+        <a href="./session/">Ver cartazes cinéticos <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="casting">
+        <canvas id="threads" tabindex="0" aria-label="Fios de cromo. Arraste ou use as setas para girar. Toque ou pressione Enter para mudar o percurso."></canvas>
+        <p class="gesture">Arraste para conduzir os fios · Toque para entrelaçar</p>
+        <div class="cast-tools">
+          <button type="button" data-motion>Pausar</button>
+          <label>Conexão <input type="range" min="0" max="100" value="52"></label>
+          <button type="button" data-weave aria-pressed="false">Entrelaçar</button>
+        </div>
+      </div>
+    </section>
+    <section id="frequencia" class="piece" tabindex="-1" aria-labelledby="sound-title">
+      <div class="edition">
+        <p class="imprint"><span>03</span> HAKO REC</p>
+        <h2 id="sound-title">Frequência.</h2>
+        <p>Trabalhamos com artistas para desenvolver uma linguagem própria, da sonoridade à capa do disco.</p>
+        <a href="./rec/">Abrir estudo sonoro <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="casting">
+        <canvas id="resonator" tabindex="0" aria-label="Escultura sonora. Arraste ou use as setas para girar. Toque ou pressione Enter para emitir um pulso visual."></canvas>
+        <p class="gesture">Arraste para girar · Toque para pulsar</p>
+        <div class="cast-tools">
+          <button type="button" data-motion>Pausar</button>
+          <label><output for="pitch">110 Hz</output><input id="pitch" aria-label="Frequência em hertz" type="range" min="55" max="220" value="110"></label>
+          <button type="button" data-audio aria-pressed="false">Ouvir</button>
+        </div>
+      </div>
+    </section>
+    <nav id="universos" aria-label="Universos HAKO">
+      <a href="#estudio" data-depth>
+        <span>Studios</span><small>Matéria Viva</small>
+        <canvas data-print="metal" aria-hidden="true"></canvas><b aria-hidden="true">↑</b>
+      </a>
+      <a href="#fluxo" data-depth>
+        <span>Session</span><small>Fluxo</small>
+        <canvas data-print="poster" aria-hidden="true"></canvas><b aria-hidden="true">↑</b>
+      </a>
+      <a href="#frequencia" data-depth>
+        <span>Rec</span><small>Frequência</small>
+        <canvas data-print="wave" aria-hidden="true"></canvas><b aria-hidden="true">↑</b>
+      </a>
+    </nav>
+    <section id="contatos" class="commission" tabindex="-1">
+      <h2>Vamos<br>criar?</h2>
+      <div class="brief">
+        <fieldset>
+          <legend>O que você tem em mente?</legend>
+          <label><input type="checkbox" value="Direção criativa">Direção criativa</label>
+          <label><input type="checkbox" value="Identidade visual">Identidade visual</label>
+          <label><input type="checkbox" value="Site interativo">Site interativo</label>
+          <label><input type="checkbox" value="Fotografia">Fotografia</label>
+          <label><input type="checkbox" value="Audiovisual">Audiovisual</label>
+          <label><input type="checkbox" value="Música">Música</label>
+        </fieldset>
+        <a id="project" href="https://wa.me/5511963461612?text=Ol%C3%A1%20HAKO%21%20Quero%20conversar%20sobre%20um%20projeto." target="_blank" rel="noopener noreferrer">Conversar pelo WhatsApp <span>↗</span></a>
+      </div>
+      <div class="signoff">
+        <a href="#identidade">Filipe Nunes · Direção criativa</a>
+        <a href="https://www.instagram.com/nunes_filipe/" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
+        <a href="#inicio">Voltar ao início ↑</a>
+      </div>
     </section>
   </main>
-  <aside class="site-contacts" id="contatos" aria-label="Contatos oficiais" tabindex="-1">
-    <a class="site-contact site-contact--instagram" href="https://www.instagram.com/nunes_filipe/" target="_blank" rel="noopener noreferrer" aria-label="Instagram de Filipe Nunes, @nunes_filipe">
-      <svg viewBox="0 0 24 24" aria-hidden="true" fill="none"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01" stroke-linecap="round"/></svg>
-      <span>@nunes_filipe</span>
-    </a>
-    <a class="site-contact site-contact--whatsapp" href="https://wa.me/5511963461612" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp de Filipe Nunes, +55 11 96346-1612">
-      <svg viewBox="0 0 24 24" aria-hidden="true" fill="none"><path d="M20.6 11.8a8.6 8.6 0 0 1-12.7 7.5l-4.3 1.1 1.1-4.2a8.6 8.6 0 1 1 15.9-4.4Z"/><path d="M9 8.2c-.8 0-1.3.7-1.3 1.5 0 2.6 3.9 6 6.1 6 .8 0 1.6-.6 1.6-1.4l-2.2-1.1-.9.7c-1.1-.6-2.1-1.6-2.7-2.8l.6-.8L9 8.2Z" stroke-linejoin="round"/></svg>
-      <span>WhatsApp</span>
-    </a>
-  </aside>
 </body>
 </html>
+
