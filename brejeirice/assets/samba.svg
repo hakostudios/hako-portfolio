@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 350">
+<defs>
+ <pattern id="meio" patternUnits="userSpaceOnUse" width="7" height="7"><circle cx="2" cy="2" r="1.65" fill="#132944"/></pattern>
+ <g id="som" stroke="#132944" stroke-width="4" stroke-linejoin="round"><path d="M0 0q-8-22-1-45l22 16q7 6 0 20L10-23 8 5C7 24-20 21-19 9-19 3-11-2 0 0Z" fill="#132944"/></g>
+ <g id="pl" stroke="#132944" stroke-linejoin="round">
+  <path fill="#132944" d="M-36 0q32 10 72 0l-4 34q-34 8-68-1z"/>
+  <path fill="#fff4d7" stroke-width="3" d="M-40 7q42 4 78 1Q25 21 4 19q-33-2-44-12zm-1 21q42 5 81 0Q28 17 3 17q-30-1-44 11z"/>
+  <path stroke-width="4" fill="none" d="m0-3 0 16m0 8v21"/>
+ </g>
+</defs>
+<g fill="#132944"><path d="M67 148Q67 111 27 108Q67 106 68 65Q70 105 109 108Q69 112 67 148Z"/><path d="M414 295Q417 251 373 249Q414 246 414 205Q416 246 457 249Q413 252 414 295Z"/><path d="M450 208Q450 187 424 186Q452 185 453 161Q454 183 475 186Q450 189 450 208Z"/></g>
+<use href="#som" transform="translate(176 70) rotate(-12) scale(.8)"/><use href="#som" transform="translate(462 102) rotate(25) scale(.9)"/>
+<g transform="translate(262 177) rotate(-22)" stroke="#132944" stroke-width="6" stroke-linejoin="round">
+ <path d="M-172-14L-163 49C-141 126 146 129 168 48L174-13Z" fill="#174fa2"/>
+ <path d="M-165 40C-146 113 142 114 168 39L168 51C147 129-143 126-163 51Z" fill="#fff4d7"/>
+ <ellipse rx="175" ry="70" cy="-14" fill="#fff4d7"/>
+ <ellipse rx="167" ry="60" cy="-13" fill="#f9dfa8" stroke-width="3"/>
+ <ellipse rx="166" ry="59" cy="-13" fill="url(#meio)" opacity=".73"/>
+ <ellipse rx="146" ry="52" cx="17" cy="-9" fill="#fff4d7" stroke="none"/>
+ <path d="M-127-17Q-81-49 43-47M-106-9Q-81-18-61-18M98 4l31-13" stroke-width="4" fill="none" stroke-linecap="round"/>
+ <use href="#pl" transform="translate(0,58) scale(.95 .92)"/><use href="#pl" transform="translate(-112 41) rotate(16) scale(.74 .96)"/><use href="#pl" transform="translate(112 41) rotate(-16) scale(.74 .96)"/>
+ <g fill="#ffd44f" stroke-width="4"><path id="peg" d="M-4 0h8v49H-4zM-7-5H7V7H-7ZM-6 47H6v7H-6Z" transform="translate(62,50) rotate(-6)"/><use href="#peg" transform="scale(-1 1)"/></g>
+</g>
+<path d="M19 240l41-1M35 286l32-21M68 320l18-34M294 8l-2 29M337 17l-17 24M252 12l10 26" stroke="#132944" stroke-width="7" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-80 -80 160 160" fill="#112746">
+ <defs>
+  <path id="up" d="M-51 1a51 51 0 1 1 102 0"/>
+  <path id="low" d="M-63 1a63 63 0 0 0 126 0"/>
+  <path id="star" d="m0 -7 2 5 5 2 -5 2 -2 5 -2 -5 -5 -2 5 -2Z"/>
+ </defs>
+ <circle fill="#fff4d7" r="75" stroke="#112746" stroke-width="3.5"/>
+ <circle r="68.8" fill="none" stroke="#112746" stroke-width="1.6"/>
+ <circle r="44" fill="none" stroke="#112746" stroke-width="1.6"/>
+ <g font-family="sans-serif" text-anchor="middle" font-weight="900" font-size="16.9" letter-spacing="1.5">
+  <text><textPath href="#up" startOffset="50%" textLength="130" lengthAdjust="spacingAndGlyphs">BREJEIRICE</textPath></text>
+  <text font-size="16.2" letter-spacing="1.6"><textPath href="#low" startOffset="50%" textLength="130" lengthAdjust="spacingAndGlyphs">DESDE 2022</textPath></text>
+ </g>
+ <use href="#star" x="-57" y="5"/><use href="#star" x="57" y="5"/>
+ <g transform="rotate(12)" fill="none" stroke="#112746" stroke-width="3.35" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M-2-23Q2-31 9-33M-1-23C-15-26-24-14-25-2Q-15-2-10-8M-20-2Q-25 6-24 13Q-15 12-11 8M-20 13Q-17 23-6 27M1-23C15-26 24-14 25-2Q15-2 10-8M20-2Q25 6 24 13Q15 12 11 8M20 13Q17 23 6 27"/>
+  <path d="M0-24Q-11-21-11-6Q-3-8 0-13Q3-8 11-6Q11-21 0-24Z" fill="#112746"/>
+  <path d="M-10-6Q-14 1-14 8Q-2 5 0-3Q2 5 14 8Q14 1 10-6M-11 8Q-11 15-8 21Q-1 18 0 10Q1 18 8 21Q11 15 11 8M-7 21L0 32L7 21M0-13V-3M0-2 0 10"/>
+ </g>
+</svg>
